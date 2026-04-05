@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.quote-generator {
+    max-width: 500px;
+    margin: auto;
+}
+
+button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: gray;
+}
+
+.quote-card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    opacity: 0;
+    animation: fadeIn 0.5s forwards;
+}
+
+.error {
+    color: red;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
